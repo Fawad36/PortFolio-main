@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fawad Ali — Full Stack Developer & AI Engineer</title>
+    <meta name="description" content="Fawad Ali — Full Stack Developer, AI Engineer & CS Graduate from University of Swat. Building modern web apps with Next.js, React, Python & AI.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <!-- Box Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <a href="#" class="logo">FA<span class="logo-dot">.</span></a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <div class="theme-toggle" id="darkMode-icon" title="Toggle theme">
+                <i class='bx bx-moon'></i>
+            </div>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Backdrop -->
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <div class="home-badge">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+
+            <h3 class="home-greeting">Hello, I'm</h3>
+            <h1 class="home-name" id="typed-name">Fawad Ali</h1>
+
+            <div class="home-roles">
+                <span class="role-tag active" data-role="0">Full Stack Developer</span>
+                <span class="role-tag" data-role="1">AI Engineer</span>
+                <span class="role-tag" data-role="2">Python Developer</span>
+                <span class="role-tag" data-role="3">Data Analyst</span>
+            </div>
+
+            <p class="home-bio">
+                CS Graduate building intelligent web applications that merge <strong>modern frontend experiences</strong> with <strong>AI-powered backends</strong>. From SaaS products to autonomous agents — I craft digital things that matter.
+            </p>
+
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/fawad-ali-613455184/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Fawad36/Fawad36" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="https://wa.me/+9203413297208" target="_blank" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            </div>
+
+            <div class="home-cta">
+                <a href="#portfolio" class="btn btn-primary">View My Work <i class='bx bx-arrow-back bx-rotate-180'></i></a>
+                <a href="#" class="btn btn-outline">Download CV <i class='bx bx-download'></i></a>
+            </div>
+        </div>
+
+        <!-- Profession Ring -->
+        <div class="profession-container">
+            <div class="profession-box">
+                <div class="profession" style="--i:0;">
+                    <i class='bx bxl-python'></i>
+                    <h3>Python Dev</h3>
+                </div>
+                <div class="profession" style="--i:1;">
+                    <i class='bx bx-line-chart'></i>
+                    <h3>Data Analyst</h3>
+                </div>
+                <div class="profession" style="--i:2;">
+                    <i class='bx bx-brain'></i>
+                    <h3>AI Engineer</h3>
+                </div>
+                <div class="profession" style="--i:3;">
+                    <i class='bx bx-code-alt'></i>
+                    <h3>Frontend Dev</h3>
+                </div>
+                <div class="circle"></div>
+            </div>
+            <div class="overlay"></div>
+        </div>
+
+        <!-- Home Image -->
+        <div class="home-img">
+            <div class="home-img-glow"></div>
+            <img src="images/Faw.jpg" alt="Fawad Ali">
+        </div>
+
+        <!-- Stats Row -->
+        <div class="home-stats">
+            <div class="stat-item">
+                <span class="stat-num">3.8</span>
+                <span class="stat-label">CGPA / 4.0</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num">10+</span>
+                <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Tech Stacks</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <div class="about-img-frame">
+                <img src="images/Faw.jpg" alt="About Fawad Ali">
+                <div class="about-img-badge">
+                    <i class='bx bx-check-shield'></i>
+                    CS Graduate
+                </div>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <p class="section-eyebrow">Get to know me</p>
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3 class="about-tagline">Hi, I'm Fawad Ali 👋</h3>
+
+            <p>
+                I'm a <strong>Computer Science graduate</strong> from the University of Swat (CGPA 3.8/4.0) passionate about building full-stack applications that leverage <strong>AI and modern web technologies</strong>.
+            </p>
+            <p>
+                My stack spans <strong>Next.js, React, Node.js, Python (FastAPI/Flask/Django)</strong> and databases like <strong> MongoDB & MySQL </strong>  . I build things like AI-powered SaaS platforms, autonomous agents, and enterprise management systems.
+            </p>
+            <p>
+                📊 For data, I work with <strong> Python for data analysis and visualization  Using NumPy, Pandas,Matplotlib and Seaborn ,Plotly, Power BI & Tableau</strong>. Beyond tech, I'm a content creator, affiliate marketer <strong></strong>.
+            </p>
+
+            <div class="about-tags">
+                <span>Next.js</span><span>React</span><span>Python</span><span>FastAPI</span>
+                <span>MongoDB</span><span>Node.js</span><span>AI/ML</span><span>Data Analysis</span>
+            </div>
+
+            <a href="#contact" class="btn btn-primary">Let's Work Together <i class='bx bx-right-arrow-alt'></i></a>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <p class="section-eyebrow light">What I do</p>
+        <h2 class="heading">My <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="services-box" data-service="1">
+                <div class="service-number">01</div>
+                <div class="service-icon">
+                    <i class='bx bx-code-alt'></i>
+                </div>
+                <h3>Backend And Web Development</h3>
+                <p>Experience in backend development using Python, Django, and Flask, along with frontend development in React.js and Next.js to build responsive and scalable web applications.</p>
+                <div class="service-tech">
+                    <span>FlaskApi & Django</span> <span>Mysql & MongoDb</span> <span>Html ,Css ,Js</span>  <span>Next.js</span><span>React</span><span>Node.js</span>
+                </div>
+                <a href="#contact" class="service-link">Start a project <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+
+            <div class="services-box" data-service="2">
+                <div class="service-number">02</div>
+                <div class="service-icon">
+                    <i class='bx bxl-python'></i>
+                </div>
+                <h3>AI & Backend Systems</h3>
+                <p>Building intelligent applications with Python — from LLM-powered agents using Groq/LLaMA to scalable REST APIs with FastAPI and Django.</p>
+                <div class="service-tech">
+                    <span>FastAPI</span><span>LLMs</span><span>Flask</span>
+                </div>
+                <a href="#contact" class="service-link">Start a project <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+
+            <div class="services-box" data-service="3">
+                <div class="service-number">03</div>
+                <div class="service-icon">
+                    <i class='bx bxs-shield'></i>
+                </div>
+                <h3>Cybersecurity</h3>
+                <p>Ethical hacking, penetration testing, and network security exploration using Kali Linux, Metasploit, Wireshark, and Python automation.</p>
+                <div class="service-tech">
+                    <span>Kali Linux</span><span>Python</span><span>Wireshark</span>
+                </div>
+                <a href="#contact" class="service-link">Start a project <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+
+            <div class="services-box" data-service="4">
+                <div class="service-number">04</div>
+                <div class="service-icon">
+                    <i class='bx bx-bar-chart-alt'></i>
+                </div>
+                <h3>Data Analytics</h3>
+                <p>End-to-end data analysis pipelines — from raw data with Pandas/NumPy to interactive dashboards in Power BI, Tableau, and Plotly.</p>
+                <div class="service-tech">
+                    <span>Power BI</span><span>Pandas</span><span>Plotly</span>
+                </div>
+                <a href="#contact" class="service-link">Start a project <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+        <p class="section-eyebrow">Technical proficiency</p>
+        <h2 class="heading">My <span>Skills</span></h2>
+        <p class="skills-subtitle">Technologies I work with every day to build production-grade applications</p>
+
+        <!-- Skill Category Tabs -->
+        <div class="skill-tabs">
+            <button class="skill-tab active" data-cat="all">All</button>
+            <button class="skill-tab" data-cat="frontend">Frontend</button>
+            <button class="skill-tab" data-cat="backend">Backend</button>
+            <button class="skill-tab" data-cat="tools">Tools & AI</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+
+            <!-- Frontend -->
+            <div class="skill-orb" data-cat="frontend" data-level="90">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="90"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-javascript'></i>
+                        <span class="orb-pct">90%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>JavaScript</h4>
+                    <span class="orb-level expert">Expert</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="frontend" data-level="85">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="85"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-react'></i>
+                        <span class="orb-pct">85%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>React / Next.js</h4>
+                    <span class="orb-level advanced">Advanced</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="frontend" data-level="95">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="95"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-css3'></i>
+                        <span class="orb-pct">95%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>CSS / Tailwind</h4>
+                    <span class="orb-level expert">Expert</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="frontend" data-level="88">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="88"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-html5'></i>
+                        <span class="orb-pct">88%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>HTML5</h4>
+                    <span class="orb-level advanced">Advanced</span>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-orb" data-cat="backend" data-level="80">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="80"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-python'></i>
+                        <span class="orb-pct">80%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>Python</h4>
+                    <span class="orb-level intermediate">Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="backend" data-level="88">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="88"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-nodejs'></i>
+                        <span class="orb-pct">88%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>Node.js</h4>
+                    <span class="orb-level advanced">Advanced</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="backend" data-level="82">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="82"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-mongodb'></i>
+                        <span class="orb-pct">82%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>MongoDB</h4>
+                    <span class="orb-level intermediate">Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="backend" data-level="75">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="75"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bx-data'></i>
+                        <span class="orb-pct">75%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>SQL / MySQL</h4>
+                    <span class="orb-level intermediate">Intermediate</span>
+                </div>
+            </div>
+
+            <!-- Tools & AI -->
+            <div class="skill-orb" data-cat="tools" data-level="78">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="78"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bx-brain'></i>
+                        <span class="orb-pct">78%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>AI / LLMs</h4>
+                    <span class="orb-level intermediate">Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="tools" data-level="85">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="85"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxl-git'></i>
+                        <span class="orb-pct">85%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>Git / GitHub</h4>
+                    <span class="orb-level advanced">Advanced</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="tools" data-level="72">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="72"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bx-bar-chart-alt'></i>
+                        <span class="orb-pct">72%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>Power BI</h4>
+                    <span class="orb-level intermediate">Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-orb" data-cat="tools" data-level="80">
+                <div class="orb-ring">
+                    <svg class="orb-svg" viewBox="0 0 120 120">
+                        <circle class="orb-bg" cx="60" cy="60" r="52"/>
+                        <circle class="orb-fill" cx="60" cy="60" r="52" data-pct="80"/>
+                    </svg>
+                    <div class="orb-center">
+                        <i class='bx bxs-shield'></i>
+                        <span class="orb-pct">80%</span>
+                    </div>
+                </div>
+                <div class="orb-info">
+                    <h4>Cybersecurity</h4>
+                    <span class="orb-level intermediate">Intermediate</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Floating tech tags -->
+        <div class="tech-cloud">
+            <span>FastAPI</span><span>Flask</span><span>Django</span>
+            <span>TypeScript</span><span>Pandas</span><span>NumPy</span>
+            <span>Plotly</span><span>Stripe</span><span>Clerk</span>
+            <span>Cloudinary</span><span>Kali Linux</span><span>Tailwind</span>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio" id="portfolio">
+        <p class="section-eyebrow">Selected work</p>
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box" data-modal="project1">
+                <img src="images/portfolio1.jpg" alt="E-Commerce App">
+                <div class="portfolio-layer">
+                    <div class="portfolio-layer-content">
+                        <span class="portfolio-cat">Full Stack</span>
+                        <h4>🎨 Thumbnail Editor Pro</h4>
+                        <p>🎨 Thumbnail Editor Pro For youtube you can edit or download youtube thumnail .   html , css ,js</p>
+                        <a href="https://fawad36.github.io/ProThumnailEdits/" class="project-link"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-box featured" data-modal="project2">
+                <img src="images/portfolio2.jpg" alt="AI Chatbot">
+                <div class="portfolio-layer">
+                    <div class="portfolio-layer-content">
+                        <span class="portfolio-cat">AI / Python</span>
+                        <h4>Imaginify — AI SaaS</h4>
+                        <p>AI-powered image processing SaaS built with Next.js, Cloudinary & Hugging Face APIs.</p>
+                        <a href="https://github.com/Fawad36/ImaginifyProject" class="project-link"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="portfolio-box" data-modal="project3">
+                <img src="images/portfolio3.jpg" alt="Security Dashboard">
+                <div class="portfolio-layer">
+                    <div class="portfolio-layer-content">
+                        <span class="portfolio-cat">Security</span>
+                        <h4>Security Dashboard</h4>
+                        <p>Real-time cybersecurity monitoring tool built with Django.</p>
+                        <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div> -->
+        <!-- <div class="portfolio-box featured" data-modal="project4">
+                <img src="images/portfolio4.jpg" alt="Autonomous Agent">
+                <div class="portfolio-layer">
+                    <div class="portfolio-layer-content">
+                        <span class="portfolio-cat">AI Agent</span>
+                        <h4>Autonomous Content Agent</h4>
+                        <p>FastAPI + Streamlit agent powered by Groq/LLaMA 3.3 70B with Plotly dashboards.</p>
+                        <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div> -->
+            <div class="portfolio-box" data-modal="project5">
+                <img src="images/portfolio5.jpg" alt="Portfolio Site">
+                <div class="portfolio-layer">
+                    <div class="portfolio-layer-content">
+                        <span class="portfolio-cat">Frontend</span>
+                        <h4>Portfolio Site</h4>
+                        <p>This portfolio — responsive, dark mode, custom animations.</p>
+                        <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div>
+                <!-- <div class="portfolio-box" data-modal="project6">
+                <img src="images/portfolio6.jpg" alt="Karyana Enterprise">
+                <div class="portfolio-layer">
+                    <div class="portfolio-layer-content">
+                        <span class="portfolio-cat">Full Stack</span>
+                        <h4>Karyana Enterprise</h4>
+                        <p>Flask-based store management with POS, Udhaar tracking & WhatsApp invoices.</p>
+                        <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Portfolio Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="close"><i class='bx bx-x'></i></button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonial" id="testimonial">
+        <p class="section-eyebrow">What people say</p>
+        <h2 class="heading">Valuable <span>Testimonials</span></h2>
+
+        <div class="testimonial-container">
+            <div class="testimonial-box mySwiper">
+                <div class="testimonial-content swiper-wrapper">
+                    <div class="testimonial-slide swiper-slide">
+                        <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                        <p>Fawad has an impressive grasp on Python, AI, and cybersecurity. His dedication to learning and problem-solving skills make him a great developer in the making. His ability to quickly adapt to new technologies is remarkable!</p>
+                        <div class="testimonial-author">
+                            <img src="images/testimonial1.jpg" alt="Ahsan Raza">
+                            <div>
+                                <h3>Ahsan Raza</h3>
+                                <span>Senior Developer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide swiper-slide">
+                        <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                        <p>Working with Fawad has been a great experience. His expertise in web development, including Next.js and React, ensures high-performance and modern UI designs. His problem-solving approach makes him stand out!</p>
+                        <div class="testimonial-author">
+                            <img src="images/testimonial2.jpg" alt="Sarah Khan">
+                            <div>
+                                <h3>Sarah Khan</h3>
+                                <span>UI/UX Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide swiper-slide">
+                        <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                        <p>Fawad's journey in cybersecurity and ethical hacking is truly inspiring. His understanding of penetration testing, network security, and automation using Python is solid. He is on the right track to becoming a top expert!</p>
+                        <div class="testimonial-author">
+                            <img src="images/testimonial3.jpg" alt="Hassan Ali">
+                            <div>
+                                <h3>Hassan Ali</h3>
+                                <span>Cybersecurity Analyst</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <p class="section-eyebrow">Get in touch</p>
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        <p class="contact-subtitle">Let's build something amazing together. I'm always open to new projects and opportunities.</p>
+
+        <!-- Direct Gmail Button -->
+        <div class="direct-email-wrap">
+            <span class="direct-email-label">Or email me directly:</span>
+            <a href="https://mail.google.com/mail/?view=cm&to=fawadahmad1108@gmail.com&su=Hello%20Fawad!&body=Hi%20Fawad%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20wanted%20to%20reach%20out.%0A%0A" class="direct-email-btn" target="_blank" rel="noopener">
+                <i class='bx bxl-gmail'></i>
+                fawadahmad1108@gmail.com
+                <span class="gmail-badge">Open Gmail</span>
+            </a>
+        </div>
+
+        <!-- Email Templates -->
+        <div class="template-section">
+            <p class="template-label"><i class='bx bx-magic-wand'></i> Quick-fill with a template:</p>
+            <div class="template-cards">
+                <div class="template-card" data-template="hire">
+                    <div class="template-icon">💼</div>
+                    <h4>Hire Me</h4>
+                    <p>Job or freelance offer</p>
+                </div>
+                <div class="template-card" data-template="project">
+                    <div class="template-icon">🚀</div>
+                    <h4>Project Collab</h4>
+                    <p>Work on something together</p>
+                </div>
+                <div class="template-card" data-template="feedback">
+                    <div class="template-icon">⭐</div>
+                    <h4>Say Hello</h4>
+                    <p>Feedback or just hi!</p>
+                </div>
+            </div>
+        </div>
+
+        <form id="contactForm" novalidate>
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="from_name">Your Name</label>
+                    <div class="input-wrapper">
+                        <i class='bx bx-user'></i>
+                        <input type="text" id="from_name" name="from_name" placeholder="John Doe" required>
+                    </div>
+                    <span class="error-message" id="name-error"></span>
+                </div>
+                <div class="form-field">
+                    <label for="from_email">Email Address</label>
+                    <div class="input-wrapper">
+                        <i class='bx bx-envelope'></i>
+                        <input type="email" id="from_email" name="from_email" placeholder="john@example.com" required>
+                    </div>
+                    <span class="error-message" id="email-error"></span>
+                </div>
+            </div>
+            <div class="form-field">
+                <label for="subject">Subject</label>
+                <div class="input-wrapper">
+                    <i class='bx bx-edit'></i>
+                    <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                </div>
+                <span class="error-message" id="subject-error"></span>
+            </div>
+            <div class="form-field">
+                <label for="message">Message</label>
+                <div class="input-wrapper textarea-wrapper">
+                    <i class='bx bx-message-detail'></i>
+                    <textarea id="message" name="message" rows="6" placeholder="Tell me about your project, idea, or just say hi!" required></textarea>
+                </div>
+                <span class="error-message" id="message-error"></span>
+            </div>
+            <div class="form-preview" id="form-preview">
+                <h4><i class='bx bx-show'></i> Preview</h4>
+                <p><strong>Subject:</strong> <span id="preview-subject"></span></p>
+                <p><strong>Message:</strong> <span id="preview-message"></span></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                <span class="btn-text">Send Message</span>
+                <i class='bx bx-send'></i>
+                <div class="btn-loader"></div>
+            </button>
+        </form>
+        <div id="form-message"></div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/+9203413297208" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+            <i class='bx bxl-whatsapp'></i>
+            <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3 class="footer-logo">FA<span>.</span></h3>
+                <p>CS Graduate & Full Stack Developer building intelligent web applications. Based in Pakistan, targeting Germany 🇩🇪</p>
+                <div class="footer-social-mini">
+                    <a href="https://www.linkedin.com/in/fawad-ali-613455184/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/Fawad36/Fawad36" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                    <a href="https://wa.me/+9203413297208" target="_blank" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><i class='bx bx-envelope'></i> fawadali.info@gmail.com</li>
+                    <li><i class='bx bx-phone'></i> +92 341 3297208</li>
+                    <li><i class='bx bx-map'></i> Pakistan</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fawad Ali. All Rights Reserved. Crafted with ❤️</p>
+            <div class="footer-iconTop">
+                <a href="#home" aria-label="Back to top"><i class='bx bx-chevron-up'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
